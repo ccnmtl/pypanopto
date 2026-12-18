@@ -4,7 +4,7 @@ six==1.17.0
 chardet==7.7.0
 idna==3.22
 certifi==2026.11.20
-urllib3==2.8.0
+urllib3==2.8.1
 requests==2.34.2
 pep8==1.7.1
 pyflakes==4.1.0
